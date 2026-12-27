@@ -23,3 +23,36 @@
 .footer-madeby{display:inline-flex;align-items:center;gap:8px}.footer-madeby a{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border:1px solid #80685a70;border-radius:50%;transition:background .2s,color .2s}.footer-madeby a:hover{background:#3d2d26;color:#fff8f3}.footer-madeby svg{width:15px;height:15px}@media(max-width:767px){.footer-madeby{justify-self:end;gap:6px}.footer-madeby a{width:28px;height:28px}}
 .profile-facts{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;margin:14px 0 4px}.profile-facts div{display:flex;gap:6px;align-items:baseline;font-size:9px;line-height:1.4}.profile-facts dt{color:#806b5f;text-transform:uppercase;letter-spacing:.7px}.profile-facts dd{margin:0;color:#44362e}.footer-madeby{display:inline-flex;align-items:center;gap:8px}.footer-madeby a{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border:1px solid #80685a70;border-radius:50%;transition:background .2s,color .2s}.footer-madeby a:hover{background:#3d2d26;color:#fff8f3}.footer-madeby svg{width:15px;height:15px}@media(max-width:767px){.profile-facts{grid-template-columns:1fr 1fr}.footer-madeby{justify-self:end;gap:6px}.footer-madeby a{width:28px;height:28px}}
 .footer-ig-pending{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border:1px solid #80685a70;border-radius:50%;opacity:.55}.footer-ig-pending svg{width:15px;height:15px}@media(max-width:767px){.footer-ig-pending{width:28px;height:28px}}
+.western-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.western-gallery .photo-button{height:clamp(280px,34vw,440px);padding:7px;border:1px solid #fff9f2;border-radius:9px;background:#fbf5f0;box-shadow:0 10px 25px #533b2c12;overflow:hidden}.western-gallery .photo-button img{width:100%;height:100%;object-fit:cover}.western-gallery .photo-button:nth-child(5n+2){transform:translateY(18px)}.western-gallery .photo-button:nth-child(5n+3){transform:translateY(7px)}
+@media(max-width:767px){.western-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.western-gallery .photo-button{height:clamp(220px,65vw,340px)}.western-gallery .photo-button:nth-child(n){transform:none}}
+/* Western collection: a crisp editorial contact sheet with all eight looks. */
+.western-page{background:linear-gradient(145deg,#e7ddd5 0%,#f5eee8 54%,#ded0c5 100%)}
+.western-page-head{margin:18px 0 30px;padding:0 0 17px;border-bottom:1px solid #9d82724d}
+.western-page-head h1{font-size:clamp(76px,10vw,130px);letter-spacing:-.055em}
+.western-page-head p{font-size:clamp(18px,2vw,26px);line-height:1.1;max-width:250px}
+.western-gallery{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.western-gallery .photo-button{position:relative;height:clamp(300px,34vw,440px);padding:0;border:1px solid #fdf9f5;border-radius:4px;background:#fffaf6;box-shadow:0 12px 26px #46352c20;overflow:hidden;cursor:zoom-in}
+.western-gallery .photo-button img{width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.western-gallery .photo-button:hover img{transform:scale(1.045)}
+.photo-overlay{position:absolute;inset:auto 0 0;min-height:72px;padding:25px 14px 13px;display:flex;align-items:end;gap:10px;text-align:left;color:#fff;background:linear-gradient(transparent,#161311c9)}
+.photo-overlay b{font:italic 16px var(--serif);color:#e6c8a4}
+.photo-overlay em{font-size:10px;line-height:1.35;font-style:normal}
+/* Traditional collection: gold-edged arches on a deep sari-red field. */
+.traditional-page{background:radial-gradient(ellipse at 50% 0,#873c47 0%,#6a2732 47%,#4e1d27 100%);position:relative;overflow:hidden}
+.traditional-page:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.16;background-image:radial-gradient(#e7c89b 0.65px,transparent .65px);background-size:13px 13px}
+.traditional-page .page-shell{position:relative}
+.traditional-page-head{text-align:center;margin:12px auto 32px;max-width:650px}
+.traditional-page-head>span{display:inline-flex;align-items:center;gap:12px;color:#e9c28c;font:italic 18px var(--serif)}
+.traditional-page-head>span:before,.traditional-page-head>span:after{content:"";width:36px;height:1px;background:#d5ad75}
+.traditional-page-head h1{margin:9px 0 8px;font-size:clamp(72px,9vw,120px);letter-spacing:-.04em}
+.traditional-page-head p{margin:0;color:#f0d9c7;font:italic 19px/1.35 var(--serif)}
+.traditional-gallery{max-width:1120px;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(150px,16vw,205px);align-items:stretch;gap:13px}
+.traditional-gallery .traditional-portrait{position:relative;min-width:0;width:100%;height:100%;padding:6px;border:1px solid #d9b679;border-radius:90px 90px 5px 5px;background:linear-gradient(145deg,#89515a,#632631);box-shadow:0 10px 22px #260d1240;transform:none;overflow:hidden;cursor:zoom-in}
+.traditional-gallery .traditional-portrait img{width:100%;height:100%;object-fit:cover;border-radius:82px 82px 2px 2px;transition:transform .45s ease}
+.traditional-gallery .traditional-portrait:hover img{transform:scale(1.04)}
+.traditional-gallery .traditional-1{grid-column:span 2;grid-row:span 2}
+.traditional-gallery .photo-overlay{padding:30px 12px 12px;min-height:67px}
+.traditional-gallery .photo-overlay b{font-size:15px}
+.traditional-page .category-labels{margin-top:28px;font-size:10px;letter-spacing:2px}
+@media(min-width:768px) and (max-width:1023px){.western-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}.western-gallery .photo-button{height:clamp(290px,40vw,390px)}.traditional-gallery{grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:190px}}
+@media(max-width:767px){.western-page-head{margin:14px 0 21px;padding-bottom:13px}.western-page-head h1{font-size:clamp(64px,16vw,88px)}.western-page-head p{font-size:18px}.western-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.western-gallery .photo-button{height:clamp(235px,64vw,360px)}.photo-overlay{min-height:66px;padding:22px 9px 10px;gap:7px}.photo-overlay em{font-size:9px}.traditional-page-head{margin:12px auto 24px}.traditional-page-head h1{font-size:clamp(60px,15vw,82px)}.traditional-page-head p{font-size:16px}.traditional-gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:clamp(180px,52vw,250px);gap:10px}.traditional-gallery .traditional-1{grid-column:span 2;grid-row:span 2}.traditional-gallery .traditional-portrait{padding:5px;border-radius:68px 68px 4px 4px}.traditional-gallery .traditional-portrait img{border-radius:61px 61px 2px 2px}.traditional-gallery .photo-overlay{min-height:58px;padding:22px 8px 9px}}
